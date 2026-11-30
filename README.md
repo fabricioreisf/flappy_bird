@@ -2,6 +2,10 @@
 
 That's my final project for the Javascript base course in @Codédex-io ! It is a very simple version of Flappy Bird. 
 
+Play on GitHub Pages! 🎮
+
+<https://fabricioreisf.github.io/flappy_bird/>
+
 ## Como rodar o projeto
 
 1. **Clone o repositório:**
